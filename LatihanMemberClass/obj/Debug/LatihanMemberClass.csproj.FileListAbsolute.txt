@@ -1,0 +1,8 @@
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\obj\Debug\LatihanMemberClass.csproj.AssemblyReference.cache
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\obj\Debug\LatihanMemberClass.csproj.CoreCompileInputs.cache
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\bin\Debug\LatihanMemberClass.exe.config
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\bin\Debug\LatihanMemberClass.exe
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\bin\Debug\LatihanMemberClass.pdb
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\obj\Debug\LatihanMemberClass.exe
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\obj\Debug\LatihanMemberClass.pdb
+C:\Users\SasmitaGou\Documents\LatihanMemberClass\obj\Debug\LatihanMemberClass.exe.config
